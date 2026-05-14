@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* =========================
+  PANTALLA 1
+========================= */
+
+.pantalla {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  overflow: hidden;
+}
+
+/* GIF */
+
+.gif-container {
+  width: 260px;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  z-index: 2;
+}
+
+img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* BOTONES */
+
+.botones {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  z-index: 2;
+}
+
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#siBtn {
+  background: white;
+  color: #ff4d6d;
+}
+
+#noBtn {
+  background: #ff4d6d;
+  color: white;
+  position: absolute;
+  left: 180px;
+  top: 0;
+}
+
+/* CORAZONES */
+
+.corazon {
+  position: absolute;
+  top: -50px;
+  color: white;
+  pointer-events: none;
+  animation: caer linear forwards;
+}
+
+@keyframes caer {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* =========================
+  PANTALLA 2 (LILA)
+========================= */
+
+#principal {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  display: none;
+
+  background: linear-gradient(135deg, #b388ff, #e1bee7);
+
+  color: white;
+
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  overflow: hidden;
+
+  padding: 20px;
+}
+
+/* LETRA */
+
+.letra {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.6;
+}
